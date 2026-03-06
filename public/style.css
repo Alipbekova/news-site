@@ -1,0 +1,7 @@
+body{font-family:Arial;margin:0;background:#f4f4f4;}
+header{background:black;color:white;text-align:center;padding:20px;}
+main{max-width:900px;margin:auto;padding:20px;}
+.card{background:white;padding:15px;margin-bottom:15px;border-radius:10px;box-shadow:0 0 5px rgba(0,0,0,0.1);}
+img{margin-top:10px;border-radius:5px;max-width:100%;}
+form input, form textarea, form button{width:100%;padding:8px;margin-bottom:10px;}
+form button{cursor:pointer;}

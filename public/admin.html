@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Админ-панель</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Админ-панель AcePoint</h1>
+</header>
+
+<main>
+<form id="newsForm" enctype="multipart/form-data">
+  <input type="text" name="title" placeholder="Заголовок"><br><br>
+  <input type="date" name="date"><br><br>
+  <textarea name="text" placeholder="Текст новости"></textarea><br><br>
+  <input type="file" name="image"><br><br>
+  <button type="submit">Добавить новость</button>
+</form>
+
+<script>
+const form = document.getElementById("newsForm")
+form.addEventListener("submit", async e=>{
+  e.preventDefault()
+  const data = new FormData(form)
+  const res = await fetch("/news", {method:"POST", body:data})
+  const result = await res.json()
+  alert("Новость добавлена!")
+  form.reset()
+})
+</script>
+
+</main>
+</body>
+</html>
